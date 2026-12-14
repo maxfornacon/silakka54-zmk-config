@@ -4,6 +4,16 @@ ZMK firmware configuration for the Silakka54 wireless 54-key split keyboard with
 
 The Silakka54 is based on the [Lily58](https://github.com/kata0510/Lily58) layout, but with 54 keys instead of 58 (no encoder keys and reduced thumb cluster). This config uses the official Lily58 shield with the 4 missing key positions mapped to `&none`.
 
+## Layout
+
+Written for the **German macOS keyboard layout** (QWERTZ). See the comments in `config/lily58.keymap`.
+
+- **Base:** QWERTZ with home-row mods (hold A/S/D/F and J/K/L/Ö for Ctrl/Opt/Cmd/Shift)
+- **Nav** (hold left middle thumb): arrows on H/J/K/L, Pos1/End/PgUp/PgDn, media, Bluetooth
+- **Sym** (hold right middle thumb): brackets and programming symbols, F-keys
+
+The OLED displays are enabled via `CONFIG_ZMK_DISPLAY=y` in `config/lily58.conf`.
+
 ## Building Firmware
 
 ### Via GitHub Actions (recommended)
@@ -81,7 +91,7 @@ The keymap is located in `config/lily58.keymap`. After making changes:
 
 ## Bluetooth Controls
 
-All Bluetooth controls are on the **Lower layer** (hold the middle left thumb key).
+All Bluetooth controls are on the **Nav layer** (hold the middle left thumb key).
 
 ### Profile Selection (top row, left side)
 | Key | Function |
@@ -101,15 +111,15 @@ All Bluetooth controls are on the **Lower layer** (hold the middle left thumb ke
 | ` (backtick) | `BT_CLR_ALL` - Clear ALL profile pairings |
 
 ### Pairing a New Device
-1. Hold **Lower** + press **1-5** to select a profile
+1. Hold **Nav** + press **1-5** to select a profile
 2. The keyboard enters pairing mode if the profile is empty
 3. On your device, search for "Lily58" and connect
 
 ### Switching Between Devices
-1. Hold **Lower** + press the profile number (1-5) for that device
+1. Hold **Nav** + press the profile number (1-5) for that device
 
 ### Troubleshooting Connection Issues
-1. Hold **Lower** + **ESC** to clear the current profile
+1. Hold **Nav** + **ESC** to clear the current profile
 2. Remove the keyboard from your device's Bluetooth settings
 3. Re-pair by selecting the profile again
 
