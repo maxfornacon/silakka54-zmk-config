@@ -6,8 +6,8 @@
  *   &kp Y -> Z,  &kp Z -> Y,  &kp MINUS -> ß,  &kp LBKT -> Ü,
  *   &kp SEMI -> Ö,  &kp SQT -> Ä,  &kp SLASH -> -,  &kp RBKT -> +
  * Symbols are therefore built from Shift (LS) / Option (LA) combinations.
- * If < and ^ come out swapped, change macOS keyboard type to ISO
- * (System Settings > Keyboard) or swap GRAVE and NON_US_BSLH below.
+ * macOS swaps the ^ and < keys for this keyboard, so here GRAVE sends <
+ * and NON_US_BSLH sends ^. If they ever come out swapped, swap them back.
  *
  * Key positions (for hold-trigger-key-positions):
  *   0- 5 |  6-11      row 0
@@ -75,7 +75,7 @@
 //                       | CMD  | NAV  |SPACE |             | BSPC | SYM  |ENTER |
             display-name = "Base";
             bindings = <
-&kp GRAVE &kp N1        &kp N2        &kp N3        &kp N4        &kp N5                           &kp N6    &kp N7        &kp N8        &kp N9        &kp N0         &kp MINUS
+&kp NON_US_BSLH &kp N1        &kp N2        &kp N3        &kp N4        &kp N5                           &kp N6    &kp N7        &kp N8        &kp N9        &kp N0         &kp MINUS
 &kp TAB   &kp Q         &kp W         &kp E         &kp R         &kp T                            &kp Y     &kp U         &kp I         &kp O         &kp P          &kp LBKT
 &kp ESC   &hml LCTRL A  &hml LALT S   &hml LGUI D   &hml LSHFT F  &kp G                            &kp H     &hmr RSHFT J  &hmr RGUI K   &hmr RALT L   &hmr RCTRL SEMI &kp SQT
 &kp LSHFT &kp Z         &kp X         &kp C         &kp V         &kp B      &none      &none      &kp N     &kp M         &kp COMMA     &kp DOT       &kp SLASH      &kp RSHFT
@@ -111,7 +111,7 @@
             display-name = "Sym";
             bindings = <
 &kp F1  &kp F2        &kp F3          &kp F4          &kp F5        &kp F6                     &kp F7         &kp F8     &kp F9     &kp F10       &kp F11       &kp F12
-&trans  &kp LS(EQUAL) &kp NON_US_BSLH &kp LS(NON_US_BSLH) &kp SLASH &kp LA(N7)                 &kp GRAVE      &kp LA(N8) &kp LA(N9) &kp LS(N4)    &kp LA(LS(N7)) &kp EQUAL
+&trans  &kp LS(EQUAL) &kp GRAVE &kp LS(GRAVE) &kp SLASH &kp LA(N7)                 &kp NON_US_BSLH      &kp LA(N8) &kp LA(N9) &kp LS(N4)    &kp LA(LS(N7)) &kp EQUAL
 &trans  &kp LS(N1)    &kp LS(RBKT)    &kp LS(N7)      &kp LS(N0)    &kp LS(N6)                 &kp NON_US_HASH &kp LS(N8) &kp LS(N9) &kp LS(COMMA) &kp LS(N2)    &kp LS(NON_US_HASH)
 &trans  &kp LA(N)     &kp RBKT        &kp LA(N5)      &kp LA(N6)    &kp LS(N5) &none   &none   &kp LA(L)      &kp LS(DOT) &kp LS(MINUS) &kp LS(SLASH) &kp LA(E)   &trans
                                       &trans          &trans        &trans     &none   &none   &trans         &trans     &trans

@@ -12,7 +12,7 @@ Written for the **German macOS keyboard layout** (QWERTZ). See the comments in `
 - **Nav** (hold left middle thumb): arrows on H/J/K/L, Pos1/End/PgUp/PgDn, media, Bluetooth
 - **Sym** (hold right middle thumb): brackets and programming symbols, F-keys
 
-The OLED displays are enabled via `CONFIG_ZMK_DISPLAY=y` in `config/lily58.conf`.
+The nice!view displays are enabled via the `nice_view_adapter nice_view` shields in `build.yaml`.
 
 ## Building Firmware
 
